@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T23:58:27.035945Z",
+  "generated": "2026-12-01T21:46:08.014229Z",
   "today": "2026-07-09",
   "rows": [
     {
@@ -357,124 +357,124 @@
     }
   ],
   "market": {
-    "generated": "2026-11-30T23:58:21.081800Z",
+    "generated": "2026-12-01T21:46:03.845376Z",
     "indices": [
       {
         "name": "S&P 500",
-        "pct": 0.65
+        "pct": 0.81
       },
       {
         "name": "Dow",
-        "pct": 0.1
+        "pct": 0.22
       },
       {
         "name": "Nasdaq",
-        "pct": 1.45
+        "pct": 1.31
       },
       {
         "name": "Nikkei",
-        "pct": 2.11
+        "pct": 2.32
       },
       {
         "name": "Hang Seng",
-        "pct": 2.11
+        "pct": 0.92
       }
     ],
     "commodities": [
       {
         "name": "Brent",
-        "pct": -7.8
+        "pct": -3.93
       },
       {
         "name": "WTI",
-        "pct": -0.85
+        "pct": 4.7
       }
     ],
     "forex": [
       {
         "name": "USD/INR",
-        "pct": -0.17
+        "pct": -0.54
       }
     ],
     "vix": [
       {
         "name": "India VIX",
-        "pct": -1.72
+        "pct": -2.36
       }
     ],
     "india": [
       {
         "name": "Sensex",
-        "d1": -1.17,
-        "w1": 0.38
+        "d1": 2.02,
+        "w1": 1.31
       },
       {
         "name": "Nifty 50",
-        "d1": -1.07,
-        "w1": 0.36
+        "d1": 2.12,
+        "w1": 1.36
       }
     ],
     "sectors": [
       {
-        "name": "Nifty Metal",
-        "pct": 1.4
-      },
-      {
-        "name": "Nifty Energy",
-        "pct": 0.15
-      },
-      {
-        "name": "Nifty Pharma",
-        "pct": -0.4
-      },
-      {
         "name": "Nifty Bank",
-        "pct": -0.78
-      },
-      {
-        "name": "Nifty FMCG",
-        "pct": -0.93
+        "pct": 2.77
       },
       {
         "name": "Nifty Realty",
-        "pct": -1.43
+        "pct": 2.73
       },
       {
-        "name": "Nifty Auto",
-        "pct": -1.48
+        "name": "Nifty Pharma",
+        "pct": 2.56
       },
       {
         "name": "Nifty IT",
-        "pct": -1.88
+        "pct": 2.09
+      },
+      {
+        "name": "Nifty Auto",
+        "pct": 1.92
+      },
+      {
+        "name": "Nifty Energy",
+        "pct": 1.57
+      },
+      {
+        "name": "Nifty Metal",
+        "pct": 0.95
+      },
+      {
+        "name": "Nifty FMCG",
+        "pct": 0.85
       }
     ],
     "sectorTrend": {
-      "leader": "Nifty Metal",
+      "leader": "Nifty Bank",
       "streak": 1,
       "prev": null,
       "status": "new / rotated"
     },
-    "biasScore": 1.28,
+    "biasScore": 1.12,
     "bias": "positive",
     "news": [
       {
-        "t": "Why is the Stock Market Up Today? BSE Sensex Soars Over 750 Points; Nifty 50 Above 25,800 - Kotak Neo",
-        "tone": "pos"
+        "t": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Trade - Kotak Neo",
+        "tone": "neg"
       },
       {
-        "t": "Share Market News: Sensex Soars 1,000 Points: 5 Reasons Behind Stock Market Rally Today - NDTV",
-        "tone": "pos"
+        "t": "Stock Market Today: Sensex falls 538 points, Nifty slips below 25,900 amid selling in auto and banking stocks - Howl.Link",
+        "tone": "neg"
       },
       {
-        "t": "Stock markets climb in early trade led by foreign fund inflows, lower crude oil prices - DD News",
-        "tone": "pos"
-      },
-      {
-        "t": "India's Nifty 50 turns positive for 2026 after best month in over six years - Reuters",
+        "t": "NIFTY 50 (^NSEI) Charts, Data &amp; News - Yahoo Finance - Yahoo! Finance Canada",
         "tone": "neu"
       },
       {
-        "t": "Business News: Stock and Share Market News, Economy and Finance News, Sensex, Nifty, Global Market, NSE, BSE Live IPO News - Moneycontrol.com",
+        "t": "INDIA VIX Stock Price, India VIX Market Indices, India VIX Price, Stock Performance &amp; Comparison - Moneycontrol.com",
+        "tone": "neu"
+      },
+      {
+        "t": "Sensex, Nifty Slip Ahead of RBI Policy Despite Strong GDP - HDFC Sky",
         "tone": "neu"
       }
     ]
@@ -491,17 +491,17 @@
         "openTrades": [
           {
             "name": "Varroc Engineer",
-            "ret": 22.97,
+            "ret": 27.14,
             "days": 1
           },
           {
             "name": "Accent Microcell",
-            "ret": 14.95,
+            "ret": 14.03,
             "days": 1
           },
           {
             "name": "Pricol Ltd",
-            "ret": -3.46,
+            "ret": -0.83,
             "days": 2
           }
         ]
