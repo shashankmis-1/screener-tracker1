@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T21:46:08.014229Z",
+  "generated": "2026-12-02T08:37:07.050407Z",
   "today": "2026-07-09",
   "rows": [
     {
@@ -357,7 +357,7 @@
     }
   ],
   "market": {
-    "generated": "2026-12-01T21:46:03.845376Z",
+    "generated": "2026-12-02T08:37:01.606476Z",
     "indices": [
       {
         "name": "S&P 500",
@@ -373,109 +373,109 @@
       },
       {
         "name": "Nikkei",
-        "pct": 2.32
+        "pct": 0.46
       },
       {
         "name": "Hang Seng",
-        "pct": 0.92
+        "pct": -0.6
       }
     ],
     "commodities": [
       {
         "name": "Brent",
-        "pct": -3.93
+        "pct": -1.66
       },
       {
         "name": "WTI",
-        "pct": 4.7
+        "pct": 1.34
       }
     ],
     "forex": [
       {
         "name": "USD/INR",
-        "pct": -0.54
+        "pct": 1.0
       }
     ],
     "vix": [
       {
         "name": "India VIX",
-        "pct": -2.36
+        "pct": 2.87
       }
     ],
     "india": [
       {
         "name": "Sensex",
-        "d1": 2.02,
-        "w1": 1.31
+        "d1": -1.17,
+        "w1": -0.53
       },
       {
         "name": "Nifty 50",
-        "d1": 2.12,
-        "w1": 1.36
+        "d1": -1.17,
+        "w1": -0.88
       }
     ],
     "sectors": [
       {
-        "name": "Nifty Bank",
-        "pct": 2.77
-      },
-      {
-        "name": "Nifty Realty",
-        "pct": 2.73
-      },
-      {
         "name": "Nifty Pharma",
-        "pct": 2.56
-      },
-      {
-        "name": "Nifty IT",
-        "pct": 2.09
+        "pct": -0.27
       },
       {
         "name": "Nifty Auto",
-        "pct": 1.92
-      },
-      {
-        "name": "Nifty Energy",
-        "pct": 1.57
+        "pct": -0.36
       },
       {
         "name": "Nifty Metal",
-        "pct": 0.95
+        "pct": -0.4
+      },
+      {
+        "name": "Nifty Realty",
+        "pct": -1.01
+      },
+      {
+        "name": "Nifty Energy",
+        "pct": -1.09
+      },
+      {
+        "name": "Nifty Bank",
+        "pct": -1.15
       },
       {
         "name": "Nifty FMCG",
-        "pct": 0.85
+        "pct": -1.71
+      },
+      {
+        "name": "Nifty IT",
+        "pct": -2.48
       }
     ],
     "sectorTrend": {
-      "leader": "Nifty Bank",
+      "leader": "Nifty Pharma",
       "streak": 1,
       "prev": null,
       "status": "new / rotated"
     },
-    "biasScore": 1.12,
-    "bias": "positive",
+    "biasScore": -0.06,
+    "bias": "mixed",
     "news": [
       {
-        "t": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Trade - Kotak Neo",
+        "t": "Sensex Falls 896 Points, Nifty Slips Below 25,700 - HDFC Sky",
         "tone": "neg"
       },
       {
-        "t": "Stock Market Today: Sensex falls 538 points, Nifty slips below 25,900 amid selling in auto and banking stocks - Howl.Link",
+        "t": "Stock Market Update 2 December 2026: Sensex, Nifty 50 Trade Lower After Market Opening - Kotak Neo",
+        "tone": "neu"
+      },
+      {
+        "t": "Sensex plunges over 1,200 points, Nifty slips below 25,600; what's behind today's sell-off? - Fortune India",
         "tone": "neg"
       },
       {
-        "t": "NIFTY 50 (^NSEI) Charts, Data &amp; News - Yahoo Finance - Yahoo! Finance Canada",
-        "tone": "neu"
+        "t": "Stock markets tumble in early trade; Sensex dives 725 points - The Hindu",
+        "tone": "neg"
       },
       {
-        "t": "INDIA VIX Stock Price, India VIX Market Indices, India VIX Price, Stock Performance &amp; Comparison - Moneycontrol.com",
-        "tone": "neu"
-      },
-      {
-        "t": "Sensex, Nifty Slip Ahead of RBI Policy Despite Strong GDP - HDFC Sky",
-        "tone": "neu"
+        "t": "Indian Stock Market Overview: Sensex and Nifty Decline on December 1 - India News Network",
+        "tone": "neg"
       }
     ]
   },
@@ -491,17 +491,17 @@
         "openTrades": [
           {
             "name": "Varroc Engineer",
-            "ret": 27.14,
+            "ret": 27.99,
             "days": 1
           },
           {
             "name": "Accent Microcell",
-            "ret": 14.03,
+            "ret": 12.1,
             "days": 1
           },
           {
             "name": "Pricol Ltd",
-            "ret": -0.83,
+            "ret": -3.47,
             "days": 2
           }
         ]
