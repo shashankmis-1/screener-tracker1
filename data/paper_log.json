@@ -25,8 +25,8 @@
       "entryPrice": 624.95,
       "status": "open",
       "daysHeld": 2,
-      "lastPrice": 603.25,
-      "lastReturn": -3.47,
+      "lastPrice": 617.5,
+      "lastReturn": -1.19,
       "minReturn": -3.47,
       "snap": {}
     },
@@ -89,8 +89,8 @@
       "entryPrice": 490.55,
       "status": "open",
       "daysHeld": 1,
-      "lastPrice": 549.9,
-      "lastReturn": 12.1,
+      "lastPrice": 544.6,
+      "lastReturn": 11.02,
       "minReturn": 0.0,
       "snap": {}
     },
@@ -102,8 +102,8 @@
       "entryPrice": 636.75,
       "status": "open",
       "daysHeld": 1,
-      "lastPrice": 808.15,
-      "lastReturn": 26.92,
+      "lastPrice": 819.35,
+      "lastReturn": 28.68,
       "minReturn": -0.1,
       "snap": {}
     }
