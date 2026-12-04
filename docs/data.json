@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T04:40:44.177509Z",
+  "generated": "2026-12-04T19:39:20.597534Z",
   "today": "2026-07-09",
   "rows": [
     {
@@ -357,125 +357,125 @@
     }
   ],
   "market": {
-    "generated": "2026-12-04T04:40:41.257811Z",
+    "generated": "2026-12-04T19:39:15.967973Z",
     "indices": [
       {
         "name": "S&P 500",
-        "pct": 0.06
+        "pct": -1.31
       },
       {
         "name": "Dow",
-        "pct": -0.2
+        "pct": -0.54
       },
       {
         "name": "Nasdaq",
-        "pct": 0.34
+        "pct": -2.15
       },
       {
         "name": "Nikkei",
-        "pct": -1.93
+        "pct": 1.61
       },
       {
         "name": "Hang Seng",
-        "pct": -0.61
+        "pct": -0.56
       }
     ],
     "commodities": [
       {
         "name": "Brent",
-        "pct": -6.2
+        "pct": -1.42
       },
       {
         "name": "WTI",
-        "pct": -3.91
+        "pct": -1.45
       }
     ],
     "forex": [
       {
         "name": "USD/INR",
-        "pct": -0.06
+        "pct": -0.03
       }
     ],
     "vix": [
       {
         "name": "India VIX",
-        "pct": 2.22
+        "pct": -4.91
       }
     ],
     "india": [
       {
         "name": "Sensex",
-        "d1": 0.22,
-        "w1": 0.25
+        "d1": -0.31,
+        "w1": -1.14
       },
       {
         "name": "Nifty 50",
-        "d1": 0.1,
-        "w1": 0.26
+        "d1": -0.08,
+        "w1": -0.91
       }
     ],
     "sectors": [
       {
-        "name": "Nifty IT",
-        "pct": 1.99
-      },
-      {
-        "name": "Nifty Bank",
-        "pct": 0.46
-      },
-      {
         "name": "Nifty Pharma",
-        "pct": 0.19
-      },
-      {
-        "name": "Nifty FMCG",
-        "pct": 0.14
-      },
-      {
-        "name": "Nifty Metal",
-        "pct": -0.53
+        "pct": 0.94
       },
       {
         "name": "Nifty Energy",
-        "pct": -0.74
+        "pct": 0.33
+      },
+      {
+        "name": "Nifty FMCG",
+        "pct": -0.22
       },
       {
         "name": "Nifty Auto",
-        "pct": -0.82
+        "pct": -0.25
       },
       {
         "name": "Nifty Realty",
-        "pct": -1.97
+        "pct": -0.51
+      },
+      {
+        "name": "Nifty Metal",
+        "pct": -0.61
+      },
+      {
+        "name": "Nifty IT",
+        "pct": -0.77
+      },
+      {
+        "name": "Nifty Bank",
+        "pct": -0.8
       }
     ],
     "sectorTrend": {
-      "leader": "Nifty IT",
+      "leader": "Nifty Pharma",
       "streak": 1,
       "prev": null,
       "status": "new / rotated"
     },
-    "biasScore": -0.47,
+    "biasScore": -0.59,
     "bias": "negative",
     "news": [
       {
-        "t": "Stock Market Update 4 December 2026: Sensex; Nifty 50 Trade in Mixed Directions at the Opening Bell - Kotak Neo",
+        "t": "Why is the Stock Market Up Today? BSE Sensex Soars Over 550 Points; Nifty 50 Nears 25,750 - Kotak Neo",
+        "tone": "pos"
+      },
+      {
+        "t": "Sensex, Nifty open with marginal gains amid mixed global cues - DD News",
+        "tone": "pos"
+      },
+      {
+        "t": "Taking Stock: Market welcomes RBI's 50 bps rate hike; Nifty rises to 25,700, Sensex jumps 430 pts - TradingView",
+        "tone": "pos"
+      },
+      {
+        "t": "Stock Market Weekly Round-up (Nov 30 \u2013 Dec 4, 2026) - The Indian Awaaz",
+        "tone": "pos"
+      },
+      {
+        "t": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike - Reuters",
         "tone": "neu"
-      },
-      {
-        "t": "Nifty, Sensex open lower; market to stay range-bound with positive undertone: experts - DD News",
-        "tone": "neu"
-      },
-      {
-        "t": "Stock Market Rises Ahead of RBI Monetary Policy Decision - Rediff MoneyWiz",
-        "tone": "pos"
-      },
-      {
-        "t": "Indian markets open marginally higher as investors await RBI policy decision amid inflation concerns - ChiniMandi",
-        "tone": "pos"
-      },
-      {
-        "t": "Indian shares set to open higher ahead of the expected RBI rate hike - Reuters",
-        "tone": "pos"
       }
     ]
   },
@@ -491,17 +491,17 @@
         "openTrades": [
           {
             "name": "Varroc Engineer",
-            "ret": 28.61,
+            "ret": 28.68,
             "days": 1
           },
           {
             "name": "Accent Microcell",
-            "ret": 11.02,
+            "ret": 13.63,
             "days": 1
           },
           {
             "name": "Pricol Ltd",
-            "ret": -0.53,
+            "ret": -1.19,
             "days": 2
           }
         ]
