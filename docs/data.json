@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T00:24:34.290131Z",
+  "generated": "2026-12-08T14:45:45.777992Z",
   "today": "2026-07-09",
   "rows": [
     {
@@ -357,125 +357,125 @@
     }
   ],
   "market": {
-    "generated": "2026-12-08T00:24:30.806317Z",
+    "generated": "2026-12-08T14:45:42.351353Z",
     "indices": [
       {
         "name": "S&P 500",
-        "pct": -1.02
+        "pct": 0.47
       },
       {
         "name": "Dow",
-        "pct": -0.67
+        "pct": 0.25
       },
       {
         "name": "Nasdaq",
-        "pct": -1.49
+        "pct": 0.76
       },
       {
         "name": "Nikkei",
-        "pct": -1.62
+        "pct": 0.65
       },
       {
         "name": "Hang Seng",
-        "pct": -1.17
+        "pct": 0.9
       }
     ],
     "commodities": [
       {
         "name": "Brent",
-        "pct": -2.47
+        "pct": -0.08
       },
       {
         "name": "WTI",
-        "pct": -2.43
+        "pct": -0.05
       }
     ],
     "forex": [
       {
         "name": "USD/INR",
-        "pct": -0.28
+        "pct": -0.48
       }
     ],
     "vix": [
       {
         "name": "India VIX",
-        "pct": -1.63
+        "pct": -3.53
       }
     ],
     "india": [
       {
         "name": "Sensex",
-        "d1": 0.52,
-        "w1": 0.55
+        "d1": 0.07,
+        "w1": 0.07
       },
       {
         "name": "Nifty 50",
-        "d1": 0.2,
-        "w1": 0.36
+        "d1": 0.05,
+        "w1": 0.16
       }
     ],
     "sectors": [
       {
-        "name": "Nifty IT",
-        "pct": 1.94
-      },
-      {
-        "name": "Nifty Bank",
-        "pct": 1.33
-      },
-      {
-        "name": "Nifty FMCG",
-        "pct": 0.84
-      },
-      {
         "name": "Nifty Realty",
-        "pct": 0.1
-      },
-      {
-        "name": "Nifty Pharma",
-        "pct": -0.17
-      },
-      {
-        "name": "Nifty Metal",
-        "pct": -0.19
-      },
-      {
-        "name": "Nifty Energy",
-        "pct": -0.61
+        "pct": 2.03
       },
       {
         "name": "Nifty Auto",
-        "pct": -0.62
+        "pct": 1.02
+      },
+      {
+        "name": "Nifty IT",
+        "pct": 0.62
+      },
+      {
+        "name": "Nifty Metal",
+        "pct": 0.18
+      },
+      {
+        "name": "Nifty FMCG",
+        "pct": 0.11
+      },
+      {
+        "name": "Nifty Energy",
+        "pct": 0.11
+      },
+      {
+        "name": "Nifty Pharma",
+        "pct": -0.11
+      },
+      {
+        "name": "Nifty Bank",
+        "pct": -0.17
       }
     ],
     "sectorTrend": {
-      "leader": "Nifty IT",
+      "leader": "Nifty Realty",
       "streak": 1,
       "prev": null,
       "status": "new / rotated"
     },
-    "biasScore": -1.19,
-    "bias": "negative",
+    "biasScore": 0.61,
+    "bias": "positive",
     "news": [
       {
-        "t": "Nifty, Sensex open lower; market to stay range-bound with positive undertone: experts - DD News",
+        "t": "Indian stock markets fall due to rising tensions in the Middle East - DD News",
+        "tone": "neg"
+      },
+      {
+        "t": "Why is the Stock Market Up Today? Fall in Oil Prices and FII Buying Among Others are Driving Today\u2019s Market Rally - Kotak Neo",
+        "tone": "pos"
+      },
+      {
+        "t": "Indian markets close mixed on Tuesday; Sensex drops 71 points, Nifty gains 14 - The New Indian Express",
         "tone": "neu"
       },
       {
-        "t": "Stock Market Today: Sensex Rises 684 Points, Nifty Nears 25,950 - HDFC Sky",
-        "tone": "pos"
+        "t": "India VIX Falls 3.61% to 14.41 Amid Nifty Options Expiry and Sensex Recovery - HDFC Sky",
+        "tone": "neu"
       },
       {
-        "t": "Closing Bell, 7 December 2026: Sensex and Nifty Manage to Hold on Gains; Finish in Green - Kotak Neo",
-        "tone": "pos"
-      },
-      {
-        "t": "Markets rise as IT stocks jump 4.6%, easing crude oil prices support rally - Business Standard",
-        "tone": "pos"
-      },
-      {
-        "t": "Dec. 7: Sensex jumps 681 points, Nifty reclaims 25,900 as IT stocks lead market recovery - The Indian Awaaz",
-        "tone": "pos"
+        "t": "Stock Market Today: Sensex Ends Lower, Nifty Closes Below 26,000; IT Stocks Drag Market - APAC Media",
+        "tone": "neu"
       }
     ]
   },
@@ -491,17 +491,17 @@
         "openTrades": [
           {
             "name": "Varroc Engineer",
-            "ret": 30.02,
+            "ret": 31.0,
             "days": 1
           },
           {
             "name": "Accent Microcell",
-            "ret": 10.69,
+            "ret": 10.21,
             "days": 1
           },
           {
             "name": "Pricol Ltd",
-            "ret": -0.6,
+            "ret": 1.22,
             "days": 2
           }
         ]
