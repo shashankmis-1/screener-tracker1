@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T13:58:25.427295Z",
+  "generated": "2026-12-08T00:24:34.290131Z",
   "today": "2026-07-09",
   "rows": [
     {
@@ -357,95 +357,95 @@
     }
   ],
   "market": {
-    "generated": "2026-12-07T13:58:22.800569Z",
+    "generated": "2026-12-08T00:24:30.806317Z",
     "indices": [
       {
         "name": "S&P 500",
-        "pct": -1.47
+        "pct": -1.02
       },
       {
         "name": "Dow",
-        "pct": -0.77
+        "pct": -0.67
       },
       {
         "name": "Nasdaq",
-        "pct": -2.37
+        "pct": -1.49
       },
       {
         "name": "Nikkei",
-        "pct": -0.54
+        "pct": -1.62
       },
       {
         "name": "Hang Seng",
-        "pct": 0.36
+        "pct": -1.17
       }
     ],
     "commodities": [
       {
         "name": "Brent",
-        "pct": 0.64
+        "pct": -2.47
       },
       {
         "name": "WTI",
-        "pct": 0.26
+        "pct": -2.43
       }
     ],
     "forex": [
       {
         "name": "USD/INR",
-        "pct": 0.5
+        "pct": -0.28
       }
     ],
     "vix": [
       {
         "name": "India VIX",
-        "pct": 0.0
+        "pct": -1.63
       }
     ],
     "india": [
       {
         "name": "Sensex",
-        "d1": 0.48,
-        "w1": -0.97
+        "d1": 0.52,
+        "w1": 0.55
       },
       {
         "name": "Nifty 50",
-        "d1": 0.87,
-        "w1": -0.88
+        "d1": 0.2,
+        "w1": 0.36
       }
     ],
     "sectors": [
       {
         "name": "Nifty IT",
-        "pct": 4.62
+        "pct": 1.94
       },
       {
-        "name": "Nifty Pharma",
-        "pct": 1.67
-      },
-      {
-        "name": "Nifty Metal",
-        "pct": 1.49
+        "name": "Nifty Bank",
+        "pct": 1.33
       },
       {
         "name": "Nifty FMCG",
         "pct": 0.84
       },
       {
-        "name": "Nifty Auto",
-        "pct": 0.59
+        "name": "Nifty Realty",
+        "pct": 0.1
+      },
+      {
+        "name": "Nifty Pharma",
+        "pct": -0.17
+      },
+      {
+        "name": "Nifty Metal",
+        "pct": -0.19
       },
       {
         "name": "Nifty Energy",
-        "pct": 0.27
+        "pct": -0.61
       },
       {
-        "name": "Nifty Bank",
-        "pct": 0.23
-      },
-      {
-        "name": "Nifty Realty",
-        "pct": -2.08
+        "name": "Nifty Auto",
+        "pct": -0.62
       }
     ],
     "sectorTrend": {
@@ -454,9 +454,13 @@
       "prev": null,
       "status": "new / rotated"
     },
-    "biasScore": -1.21,
+    "biasScore": -1.19,
     "bias": "negative",
     "news": [
+      {
+        "t": "Nifty, Sensex open lower; market to stay range-bound with positive undertone: experts - DD News",
+        "tone": "neu"
+      },
       {
         "t": "Stock Market Today: Sensex Rises 684 Points, Nifty Nears 25,950 - HDFC Sky",
         "tone": "pos"
@@ -466,15 +470,11 @@
         "tone": "pos"
       },
       {
-        "t": "Indian Markets Rally 2nd Day on IT Stocks; Sensex Jumps 681 Pts - Rediff MoneyWiz",
+        "t": "Markets rise as IT stocks jump 4.6%, easing crude oil prices support rally - Business Standard",
         "tone": "pos"
       },
       {
-        "t": "Tech stocks champion final-hour bull-run at Sensex, Nifty - The Week",
-        "tone": "pos"
-      },
-      {
-        "t": "Markets rally on buying in IT stocks; Sensex jumps 681 points on Monday - The New Indian Express",
+        "t": "Dec. 7: Sensex jumps 681 points, Nifty reclaims 25,900 as IT stocks lead market recovery - The Indian Awaaz",
         "tone": "pos"
       }
     ]
@@ -491,7 +491,7 @@
         "openTrades": [
           {
             "name": "Varroc Engineer",
-            "ret": 27.99,
+            "ret": 30.02,
             "days": 1
           },
           {
@@ -501,7 +501,7 @@
           },
           {
             "name": "Pricol Ltd",
-            "ret": 0.01,
+            "ret": -0.6,
             "days": 2
           }
         ]
