@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T17:09:12.269941Z",
+  "generated": "2026-12-10T01:22:03.835787Z",
   "today": "2026-07-09",
   "rows": [
     {
@@ -357,23 +357,23 @@
     }
   ],
   "market": {
-    "generated": "2026-12-09T17:09:08.565050Z",
+    "generated": "2026-12-10T01:22:00.967370Z",
     "indices": [
       {
         "name": "S&P 500",
-        "pct": -0.25
+        "pct": 0.01
       },
       {
         "name": "Dow",
-        "pct": -0.24
+        "pct": -0.01
       },
       {
         "name": "Nasdaq",
-        "pct": -0.2
+        "pct": 0.16
       },
       {
         "name": "Nikkei",
-        "pct": 0.65
+        "pct": -0.24
       },
       {
         "name": "Hang Seng",
@@ -383,98 +383,98 @@
     "commodities": [
       {
         "name": "Brent",
-        "pct": -3.18
+        "pct": -3.22
       },
       {
         "name": "WTI",
-        "pct": -0.23
+        "pct": -0.4
       }
     ],
     "forex": [
       {
         "name": "USD/INR",
-        "pct": -0.32
+        "pct": -0.12
       }
     ],
     "vix": [
       {
         "name": "India VIX",
-        "pct": 0.02
+        "pct": -3.54
       }
     ],
     "india": [
       {
         "name": "Sensex",
-        "d1": 0.1,
-        "w1": 1.03
+        "d1": -0.08,
+        "w1": -0.09
       },
       {
         "name": "Nifty 50",
-        "d1": 0.11,
-        "w1": 1.14
+        "d1": 0.05,
+        "w1": 0.16
       }
     ],
     "sectors": [
       {
-        "name": "Nifty IT",
-        "pct": 1.41
-      },
-      {
-        "name": "Nifty Pharma",
-        "pct": 0.29
-      },
-      {
-        "name": "Nifty Bank",
-        "pct": 0.22
+        "name": "Nifty Realty",
+        "pct": 2.03
       },
       {
         "name": "Nifty Auto",
-        "pct": -0.51
+        "pct": 1.02
+      },
+      {
+        "name": "Nifty IT",
+        "pct": 0.62
       },
       {
         "name": "Nifty Metal",
-        "pct": -0.51
-      },
-      {
-        "name": "Nifty Energy",
-        "pct": -0.6
+        "pct": 0.18
       },
       {
         "name": "Nifty FMCG",
-        "pct": -0.83
+        "pct": 0.11
       },
       {
-        "name": "Nifty Realty",
-        "pct": -1.25
+        "name": "Nifty Energy",
+        "pct": 0.11
+      },
+      {
+        "name": "Nifty Pharma",
+        "pct": -0.11
+      },
+      {
+        "name": "Nifty Bank",
+        "pct": -0.17
       }
     ],
     "sectorTrend": {
-      "leader": "Nifty IT",
+      "leader": "Nifty Realty",
       "streak": 1,
       "prev": null,
       "status": "new / rotated"
     },
-    "biasScore": 0.17,
+    "biasScore": 0.16,
     "bias": "mixed",
     "news": [
       {
-        "t": "Why is the Stock Market Up Today? Fall in Oil Prices and FII Buying Among Others are Driving Today\u2019s Market Rally - Kotak Neo",
-        "tone": "pos"
-      },
-      {
-        "t": "Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times - The Economic Times",
+        "t": "Stock market outlook today, 10 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
         "tone": "neu"
       },
       {
-        "t": "Stock Market Today: Sensex, Nifty Trade Higher - HDFC Sky",
+        "t": "Sensex, Nifty edge higher as IT, banking stocks offset sectoral losses - The Economic Times",
+        "tone": "neu"
+      },
+      {
+        "t": "Closing Bell, 9 December 2026: Markets Witness Choppy Session; BSE Sensex and Nifty 50 End in Green - Kotak Neo",
+        "tone": "neu"
+      },
+      {
+        "t": "Stock Market Highlights: Sensex Gains 105 Points, Nifty 50 Ends Above 25,950 Amid Volatility; Eternal, HCL Tech, Infosys Lead - NDTV Profit",
         "tone": "pos"
       },
       {
         "t": "Sensex, Nifty Gain Amid Caution Ahead of US Fed Decision - Rediff MoneyWiz",
-        "tone": "pos"
-      },
-      {
-        "t": "Stock Market Today: Sensex Rises 106 Points, Nifty Ends Flat at 25,964; IT Stocks Lead Gains - APAC Media",
         "tone": "pos"
       }
     ]
@@ -491,7 +491,7 @@
         "openTrades": [
           {
             "name": "Varroc Engineer",
-            "ret": 30.59,
+            "ret": 31.0,
             "days": 1
           },
           {
@@ -501,7 +501,7 @@
           },
           {
             "name": "Pricol Ltd",
-            "ret": 1.62,
+            "ret": 1.22,
             "days": 2
           }
         ]
