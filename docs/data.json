@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T01:22:03.835787Z",
+  "generated": "2026-12-10T18:42:39.736655Z",
   "today": "2026-07-09",
   "rows": [
     {
@@ -357,125 +357,125 @@
     }
   ],
   "market": {
-    "generated": "2026-12-10T01:22:00.967370Z",
+    "generated": "2026-12-10T18:42:34.602478Z",
     "indices": [
       {
         "name": "S&P 500",
-        "pct": 0.01
+        "pct": -2.61
       },
       {
         "name": "Dow",
-        "pct": -0.01
+        "pct": -2.79
       },
       {
         "name": "Nasdaq",
-        "pct": 0.16
+        "pct": -2.76
       },
       {
         "name": "Nikkei",
-        "pct": -0.24
+        "pct": -1.1
       },
       {
         "name": "Hang Seng",
-        "pct": 0.9
+        "pct": -0.49
       }
     ],
     "commodities": [
       {
         "name": "Brent",
-        "pct": -3.22
+        "pct": 0.18
       },
       {
         "name": "WTI",
-        "pct": -0.4
+        "pct": -0.23
       }
     ],
     "forex": [
       {
         "name": "USD/INR",
-        "pct": -0.12
+        "pct": 0.12
       }
     ],
     "vix": [
       {
         "name": "India VIX",
-        "pct": -3.54
+        "pct": 0.14
       }
     ],
     "india": [
       {
         "name": "Sensex",
-        "d1": -0.08,
-        "w1": -0.09
+        "d1": 0.13,
+        "w1": 1.05
       },
       {
         "name": "Nifty 50",
-        "d1": 0.05,
-        "w1": 0.16
+        "d1": 0.11,
+        "w1": 1.14
       }
     ],
     "sectors": [
       {
-        "name": "Nifty Realty",
-        "pct": 2.03
-      },
-      {
-        "name": "Nifty Auto",
-        "pct": 1.02
-      },
-      {
         "name": "Nifty IT",
-        "pct": 0.62
-      },
-      {
-        "name": "Nifty Metal",
-        "pct": 0.18
-      },
-      {
-        "name": "Nifty FMCG",
-        "pct": 0.11
-      },
-      {
-        "name": "Nifty Energy",
-        "pct": 0.11
+        "pct": 1.41
       },
       {
         "name": "Nifty Pharma",
-        "pct": -0.11
+        "pct": 0.29
       },
       {
         "name": "Nifty Bank",
-        "pct": -0.17
+        "pct": 0.22
+      },
+      {
+        "name": "Nifty Auto",
+        "pct": -0.51
+      },
+      {
+        "name": "Nifty Metal",
+        "pct": -0.51
+      },
+      {
+        "name": "Nifty Energy",
+        "pct": -0.6
+      },
+      {
+        "name": "Nifty FMCG",
+        "pct": -0.83
+      },
+      {
+        "name": "Nifty Realty",
+        "pct": -1.25
       }
     ],
     "sectorTrend": {
-      "leader": "Nifty Realty",
+      "leader": "Nifty IT",
       "streak": 1,
       "prev": null,
       "status": "new / rotated"
     },
-    "biasScore": 0.16,
-    "bias": "mixed",
+    "biasScore": -2.01,
+    "bias": "negative",
     "news": [
       {
-        "t": "Stock market outlook today, 10 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-        "tone": "neu"
-      },
-      {
-        "t": "Sensex, Nifty edge higher as IT, banking stocks offset sectoral losses - The Economic Times",
-        "tone": "neu"
-      },
-      {
-        "t": "Closing Bell, 9 December 2026: Markets Witness Choppy Session; BSE Sensex and Nifty 50 End in Green - Kotak Neo",
-        "tone": "neu"
-      },
-      {
-        "t": "Stock Market Highlights: Sensex Gains 105 Points, Nifty 50 Ends Above 25,950 Amid Volatility; Eternal, HCL Tech, Infosys Lead - NDTV Profit",
+        "t": "Stock Market Highlights: Sensex Tanks 672 Points, Nifty Ends Below 25,800; Reliance, JSW Steel, HCL Tech Top Losers - NDTV Profit",
         "tone": "pos"
       },
       {
-        "t": "Sensex, Nifty Gain Amid Caution Ahead of US Fed Decision - Rediff MoneyWiz",
+        "t": "Sensex, Nifty Tumble as US Fed Rate Hike Weighs on Markets - Rediff MoneyWiz",
+        "tone": "neg"
+      },
+      {
+        "t": "Stock Market Update 10 December 2026: Sensex Gains Over 250 Pts; Nifty 50 Above 26,000 in Early Trading - Kotak Neo",
         "tone": "pos"
+      },
+      {
+        "t": "Indian Stock Market After US Fed Rate Hike: Nifty And Sensex Opened Flat To Lower; Sectors In Focus - Outlook Money",
+        "tone": "neu"
+      },
+      {
+        "t": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Close In Red As US Fed Hikes Interest Rate - NDTV",
+        "tone": "neu"
       }
     ]
   },
@@ -491,17 +491,17 @@
         "openTrades": [
           {
             "name": "Varroc Engineer",
-            "ret": 31.0,
+            "ret": 30.59,
             "days": 1
           },
           {
             "name": "Accent Microcell",
-            "ret": 10.74,
+            "ret": 13.6,
             "days": 1
           },
           {
             "name": "Pricol Ltd",
-            "ret": 1.22,
+            "ret": 1.62,
             "days": 2
           }
         ]
