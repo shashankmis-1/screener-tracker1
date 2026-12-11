@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T18:42:39.736655Z",
+  "generated": "2026-12-11T04:16:05.462429Z",
   "today": "2026-07-09",
   "rows": [
     {
@@ -357,125 +357,125 @@
     }
   ],
   "market": {
-    "generated": "2026-12-10T18:42:34.602478Z",
+    "generated": "2026-12-11T04:16:01.820659Z",
     "indices": [
       {
         "name": "S&P 500",
-        "pct": -2.61
+        "pct": -2.91
       },
       {
         "name": "Dow",
-        "pct": -2.79
+        "pct": -3.13
       },
       {
         "name": "Nasdaq",
-        "pct": -2.76
+        "pct": -3.03
       },
       {
         "name": "Nikkei",
-        "pct": -1.1
+        "pct": -2.93
       },
       {
         "name": "Hang Seng",
-        "pct": -0.49
+        "pct": -1.04
       }
     ],
     "commodities": [
       {
         "name": "Brent",
-        "pct": 0.18
+        "pct": -1.63
       },
       {
         "name": "WTI",
-        "pct": -0.23
+        "pct": -2.45
       }
     ],
     "forex": [
       {
         "name": "USD/INR",
-        "pct": 0.12
+        "pct": 0.22
       }
     ],
     "vix": [
       {
         "name": "India VIX",
-        "pct": 0.14
+        "pct": 3.82
       }
     ],
     "india": [
       {
         "name": "Sensex",
-        "d1": 0.13,
-        "w1": 1.05
+        "d1": -0.08,
+        "w1": -0.03
       },
       {
         "name": "Nifty 50",
-        "d1": 0.11,
-        "w1": 1.14
+        "d1": -0.01,
+        "w1": 0.07
       }
     ],
     "sectors": [
       {
-        "name": "Nifty IT",
-        "pct": 1.41
-      },
-      {
-        "name": "Nifty Pharma",
-        "pct": 0.29
-      },
-      {
-        "name": "Nifty Bank",
-        "pct": 0.22
-      },
-      {
         "name": "Nifty Auto",
-        "pct": -0.51
-      },
-      {
-        "name": "Nifty Metal",
-        "pct": -0.51
-      },
-      {
-        "name": "Nifty Energy",
-        "pct": -0.6
+        "pct": 0.58
       },
       {
         "name": "Nifty FMCG",
-        "pct": -0.83
+        "pct": 0.55
+      },
+      {
+        "name": "Nifty Pharma",
+        "pct": 0.3
+      },
+      {
+        "name": "Nifty Energy",
+        "pct": -0.23
+      },
+      {
+        "name": "Nifty Bank",
+        "pct": -0.3
       },
       {
         "name": "Nifty Realty",
-        "pct": -1.25
+        "pct": -0.52
+      },
+      {
+        "name": "Nifty IT",
+        "pct": -0.95
+      },
+      {
+        "name": "Nifty Metal",
+        "pct": -1.19
       }
     ],
     "sectorTrend": {
-      "leader": "Nifty IT",
+      "leader": "Nifty Auto",
       "streak": 1,
       "prev": null,
       "status": "new / rotated"
     },
-    "biasScore": -2.01,
+    "biasScore": -2.72,
     "bias": "negative",
     "news": [
       {
-        "t": "Stock Market Highlights: Sensex Tanks 672 Points, Nifty Ends Below 25,800; Reliance, JSW Steel, HCL Tech Top Losers - NDTV Profit",
-        "tone": "pos"
-      },
-      {
-        "t": "Sensex, Nifty Tumble as US Fed Rate Hike Weighs on Markets - Rediff MoneyWiz",
+        "t": "Gift Nifty Signals Weak Opening for Sensex, Nifty - HDFC Sky",
         "tone": "neg"
       },
       {
-        "t": "Stock Market Update 10 December 2026: Sensex Gains Over 250 Pts; Nifty 50 Above 26,000 in Early Trading - Kotak Neo",
-        "tone": "pos"
+        "t": "Indian stock markets fall due to rising tensions in the Middle East - DD News",
+        "tone": "neg"
       },
       {
-        "t": "Indian Stock Market After US Fed Rate Hike: Nifty And Sensex Opened Flat To Lower; Sectors In Focus - Outlook Money",
+        "t": "Stock Market Today: Sensex Turns Flat, Nifty Around 25,700; Hindalco, Infosys , HCL Tech Top Drags - NDTV Profit",
         "tone": "neu"
       },
       {
-        "t": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Close In Red As US Fed Hikes Interest Rate - NDTV",
-        "tone": "neu"
+        "t": "US inflation concerns rattle Indian markets; Sensex falls 292 points, Nifty slips 129 points at open - ANI News",
+        "tone": "neg"
+      },
+      {
+        "t": "Stock Market Today: Sensex Ends Lower, Nifty Closes Weak on Expiry Day; SAIL, Mphasis in Focus - APAC Media",
+        "tone": "neg"
       }
     ]
   },
@@ -491,7 +491,7 @@
         "openTrades": [
           {
             "name": "Varroc Engineer",
-            "ret": 30.59,
+            "ret": 28.77,
             "days": 1
           },
           {
@@ -501,7 +501,7 @@
           },
           {
             "name": "Pricol Ltd",
-            "ret": 1.62,
+            "ret": 1.74,
             "days": 2
           }
         ]
