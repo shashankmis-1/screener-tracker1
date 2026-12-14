@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T04:01:29.149777Z",
+  "generated": "2026-12-14T19:51:02.010536Z",
   "today": "2026-07-09",
   "rows": [
     {
@@ -357,19 +357,19 @@
     }
   ],
   "market": {
-    "generated": "2026-12-12T04:01:25.701589Z",
+    "generated": "2026-12-14T19:50:59.396261Z",
     "indices": [
       {
         "name": "S&P 500",
-        "pct": 0.28
+        "pct": -0.51
       },
       {
         "name": "Dow",
-        "pct": -0.31
+        "pct": -0.57
       },
       {
         "name": "Nasdaq",
-        "pct": 1.09
+        "pct": -0.31
       },
       {
         "name": "Nikkei",
@@ -383,17 +383,17 @@
     "commodities": [
       {
         "name": "Brent",
-        "pct": -8.25
+        "pct": 0.2
       },
       {
         "name": "WTI",
-        "pct": -6.06
+        "pct": 0.61
       }
     ],
     "forex": [
       {
         "name": "USD/INR",
-        "pct": -0.35
+        "pct": -0.62
       }
     ],
     "vix": [
@@ -454,28 +454,28 @@
       "prev": null,
       "status": "new / rotated"
     },
-    "biasScore": -0.72,
+    "biasScore": -1.21,
     "bias": "negative",
     "news": [
       {
-        "t": "Why Is the Stock Market Up Today? BSE Sensex Soars Over 700 Points; Nifty Over 25,900 - Kotak Neo",
-        "tone": "pos"
+        "t": "Ahead of Market: 10 things that will decide stock market action on Tuesday - The Economic Times",
+        "tone": "neu"
       },
       {
-        "t": "Markets rally for 2nd day on buying in IT stocks; Sensex jumps 681 points - DD News",
-        "tone": "pos"
+        "t": "Stock Market LIVE Today: Nifty, Sensex Updates &amp; Business News - NDTV Profit",
+        "tone": "neu"
       },
       {
-        "t": "Stock Market Today: Sensex Jumps 765 Points, Nifty Ends Above 25,900; Tata Motors PV, Axis Bank, IndiGo Lead Gains - NDTV Profit",
-        "tone": "pos"
+        "t": "Market Midday, 14 December 2026: Sensex and Nifty 50 Trade in Red as Profit Booking and FII Selling Hit Sentiment - Kotak Neo",
+        "tone": "neu"
       },
       {
-        "t": "Sensex jumps 800 points: 3 reasons why stock market is rising today - India Today",
-        "tone": "pos"
+        "t": "Sensex Flat, Nifty Up 10 Points as PSU Banks Fall - HDFC Sky",
+        "tone": "neu"
       },
       {
-        "t": "Indian Stock Market Weekly Round-up (December 7-11, 2026) - The Indian Awaaz",
-        "tone": "pos"
+        "t": "Stock market outlook today, 14 Dec: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+        "tone": "neu"
       }
     ]
   },
@@ -491,17 +491,17 @@
         "openTrades": [
           {
             "name": "Varroc Engineer",
-            "ret": 28.67,
+            "ret": 29.87,
             "days": 1
           },
           {
             "name": "Accent Microcell",
-            "ret": 14.83,
+            "ret": 16.12,
             "days": 1
           },
           {
             "name": "Pricol Ltd",
-            "ret": 1.68,
+            "ret": 1.18,
             "days": 2
           }
         ]
