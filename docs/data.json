@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T04:58:48.023470Z",
+  "generated": "2026-12-16T14:42:55.852408Z",
   "today": "2026-07-09",
   "rows": [
     {
@@ -357,106 +357,127 @@
     }
   ],
   "market": {
-    "generated": "2026-12-16T04:58:34.627064Z",
+    "generated": "2026-12-16T14:42:51.586347Z",
     "indices": [
       {
         "name": "S&P 500",
-        "pct": -1.3
+        "pct": 0.55
       },
       {
         "name": "Dow",
-        "pct": -1.62
+        "pct": 0.06
       },
       {
         "name": "Nasdaq",
-        "pct": -0.87
+        "pct": 1.03
       },
       {
         "name": "Nikkei",
-        "pct": -0.97
+        "pct": -0.28
       },
       {
         "name": "Hang Seng",
-        "pct": -1.74
+        "pct": -0.77
       }
     ],
     "commodities": [
       {
         "name": "Brent",
-        "pct": -2.77
+        "pct": 1.05
       },
       {
         "name": "WTI",
-        "pct": -1.23
+        "pct": 2.62
       }
     ],
     "forex": [
       {
         "name": "USD/INR",
-        "pct": -0.15
+        "pct": -0.11
       }
     ],
     "vix": [
       {
         "name": "India VIX",
-        "pct": -2.69
+        "pct": 2.3
       }
     ],
     "india": [
       {
         "name": "Sensex",
-        "d1": -0.88,
-        "w1": -0.65
+        "d1": -1.1,
+        "w1": -1.16
       },
       {
         "name": "Nifty 50",
-        "d1": -0.48,
-        "w1": -0.5
+        "d1": -0.9,
+        "w1": -1.14
       }
     ],
     "sectors": [
       {
-        "name": "Nifty Pharma",
-        "pct": 1.45
+        "name": "Nifty FMCG",
+        "pct": 0.28
       },
       {
         "name": "Nifty Metal",
-        "pct": 0.57
-      },
-      {
-        "name": "Nifty Auto",
-        "pct": 0.1
-      },
-      {
-        "name": "Nifty FMCG",
-        "pct": -0.64
-      },
-      {
-        "name": "Nifty Energy",
-        "pct": -0.72
+        "pct": 0.06
       },
       {
         "name": "Nifty Realty",
-        "pct": -1.06
+        "pct": -0.48
+      },
+      {
+        "name": "Nifty Energy",
+        "pct": -0.49
+      },
+      {
+        "name": "Nifty Pharma",
+        "pct": -0.61
+      },
+      {
+        "name": "Nifty Auto",
+        "pct": -1.27
       },
       {
         "name": "Nifty Bank",
-        "pct": -1.34
+        "pct": -1.3
       },
       {
         "name": "Nifty IT",
-        "pct": -2.11
+        "pct": -2.71
       }
     ],
     "sectorTrend": {
-      "leader": "Nifty Pharma",
+      "leader": "Nifty FMCG",
       "streak": 1,
       "prev": null,
       "status": "new / rotated"
     },
-    "biasScore": -1.3,
-    "bias": "negative",
-    "news": []
+    "biasScore": 0.12,
+    "bias": "mixed",
+    "news": [
+      {
+        "t": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today\u2019s Trade - Kotak Neo",
+        "tone": "neg"
+      },
+      {
+        "t": "Stock market crash: Nifty 50 dips 200 points, Sensex below 84,000; RIL, HCL Tech, Infosys, Canara Bank among major drags - Livemint",
+        "tone": "neg"
+      },
+      {
+        "t": "Inflation concerns continue to drag Indian markets; Sensex plunges, Nifty loses 234 points - The New Indian Express",
+        "tone": "neg"
+      },
+      {
+        "t": "Stock Market Highlights: Sensex Ends 923 Points Lower, Nifty 50 At 25,667; Bank of Maharashtra Cracks 9%, Sun Pharma Up 2% - NDTV Profit",
+        "tone": "pos"
+      },
+      {
+        "t": "Stock Market Bloodbath Today: BSE Sensex Tanks 923 Pts, Nifty Falls Below 25,700 in Massive Sell-Off - APAC Media",
+        "tone": "neg"
+      }
+    ]
   },
   "paper": {
     "stats": {
@@ -470,17 +491,17 @@
         "openTrades": [
           {
             "name": "Varroc Engineer",
-            "ret": 23.36,
+            "ret": 23.71,
             "days": 1
           },
           {
             "name": "Accent Microcell",
-            "ret": 14.8,
+            "ret": 13.74,
             "days": 1
           },
           {
             "name": "Pricol Ltd",
-            "ret": 1.88,
+            "ret": 1.7,
             "days": 2
           }
         ]
