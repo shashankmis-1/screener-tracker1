@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T09:56:14.875183Z",
+  "generated": "2026-12-18T16:40:35.079740Z",
   "today": "2026-07-09",
   "rows": [
     {
@@ -357,49 +357,49 @@
     }
   ],
   "market": {
-    "generated": "2026-12-18T09:56:09.159207Z",
+    "generated": "2026-12-18T16:40:25.338446Z",
     "indices": [
       {
         "name": "S&P 500",
-        "pct": 3.19
+        "pct": 1.45
       },
       {
         "name": "Dow",
-        "pct": 2.21
+        "pct": 1.68
       },
       {
         "name": "Nasdaq",
-        "pct": 4.14
+        "pct": 1.35
       },
       {
         "name": "Nikkei",
-        "pct": 1.2
+        "pct": 2.99
       },
       {
         "name": "Hang Seng",
-        "pct": 0.61
+        "pct": -0.38
       }
     ],
     "commodities": [
       {
         "name": "Brent",
-        "pct": -3.13
+        "pct": -2.01
       },
       {
         "name": "WTI",
-        "pct": -1.79
+        "pct": -0.67
       }
     ],
     "forex": [
       {
         "name": "USD/INR",
-        "pct": 0.27
+        "pct": 0.22
       }
     ],
     "vix": [
       {
         "name": "India VIX",
-        "pct": -5.49
+        "pct": -5.42
       }
     ],
     "india": [
@@ -410,42 +410,42 @@
       },
       {
         "name": "Nifty 50",
-        "d1": 0.57,
-        "w1": -0.45
+        "d1": 0.27,
+        "w1": -0.75
       }
     ],
     "sectors": [
       {
         "name": "Nifty Pharma",
-        "pct": 1.69
+        "pct": 1.48
       },
       {
         "name": "Nifty IT",
-        "pct": 1.01
+        "pct": 1.35
       },
       {
         "name": "Nifty Bank",
-        "pct": 0.62
-      },
-      {
-        "name": "Nifty Energy",
-        "pct": 0.62
-      },
-      {
-        "name": "Nifty Metal",
-        "pct": 0.36
+        "pct": 0.52
       },
       {
         "name": "Nifty FMCG",
-        "pct": 0.33
+        "pct": 0.45
+      },
+      {
+        "name": "Nifty Metal",
+        "pct": 0.41
+      },
+      {
+        "name": "Nifty Energy",
+        "pct": 0.31
       },
       {
         "name": "Nifty Auto",
-        "pct": 0.07
+        "pct": -0.14
       },
       {
         "name": "Nifty Realty",
-        "pct": -1.5
+        "pct": -1.83
       }
     ],
     "sectorTrend": {
@@ -454,30 +454,9 @@
       "prev": null,
       "status": "new / rotated"
     },
-    "biasScore": 2.13,
+    "biasScore": 1.31,
     "bias": "positive",
-    "news": [
-      {
-        "t": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today\u2019s Trade - Kotak Neo",
-        "tone": "neg"
-      },
-      {
-        "t": "Stock Market Today: Sensex Volatile, Nifty 50 Near 25,700; Sun Pharma Rises 4%, Premier Energies Tanks 11% - NDTV Profit",
-        "tone": "pos"
-      },
-      {
-        "t": "Stock market outlook today, 18 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-        "tone": "neu"
-      },
-      {
-        "t": "Indian Stocks Open Lower as Nifty and Sensex Decline; Gold Slips - Investing.com India",
-        "tone": "neg"
-      },
-      {
-        "t": "Stock markets fall in early trade; Sensex declines 384 points - The New Indian Express",
-        "tone": "neg"
-      }
-    ]
+    "news": []
   },
   "paper": {
     "stats": {
@@ -496,12 +475,12 @@
           },
           {
             "name": "Varroc Engineer",
-            "ret": 22.03,
+            "ret": 22.33,
             "days": 1
           },
           {
             "name": "Pricol Ltd",
-            "ret": 1.13,
+            "ret": 1.11,
             "days": 2
           }
         ]
