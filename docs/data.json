@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T11:00:21.040221Z",
+  "generated": "2026-12-21T20:07:47.016474Z",
   "today": "2026-07-09",
   "rows": [
     {
@@ -357,37 +357,37 @@
     }
   ],
   "market": {
-    "generated": "2026-12-21T11:00:15.118209Z",
+    "generated": "2026-12-21T20:07:43.284699Z",
     "indices": [
       {
         "name": "S&P 500",
-        "pct": 1.46
+        "pct": 0.52
       },
       {
         "name": "Dow",
-        "pct": 1.23
+        "pct": 0.41
       },
       {
         "name": "Nasdaq",
-        "pct": 1.92
+        "pct": 0.32
       },
       {
         "name": "Nikkei",
-        "pct": 1.58
+        "pct": 1.2
       },
       {
         "name": "Hang Seng",
-        "pct": 0.95
+        "pct": 0.61
       }
     ],
     "commodities": [
       {
         "name": "Brent",
-        "pct": -2.32
+        "pct": -1.66
       },
       {
         "name": "WTI",
-        "pct": -0.6
+        "pct": 0.38
       }
     ],
     "forex": [
@@ -399,83 +399,83 @@
     "vix": [
       {
         "name": "India VIX",
-        "pct": 1.68
+        "pct": -5.44
       }
     ],
     "india": [
       {
         "name": "Sensex",
-        "d1": -0.45,
-        "w1": -1.57
+        "d1": 0.08,
+        "w1": -1.12
       },
       {
         "name": "Nifty 50",
-        "d1": -0.65,
-        "w1": -1.42
+        "d1": 0.27,
+        "w1": -0.75
       }
     ],
     "sectors": [
       {
-        "name": "Nifty IT",
-        "pct": 0.15
-      },
-      {
-        "name": "Nifty Realty",
-        "pct": -0.07
-      },
-      {
-        "name": "Nifty Auto",
-        "pct": -0.54
-      },
-      {
-        "name": "Nifty Energy",
-        "pct": -0.7
-      },
-      {
-        "name": "Nifty FMCG",
-        "pct": -1.11
-      },
-      {
         "name": "Nifty Pharma",
-        "pct": -1.47
+        "pct": 1.48
+      },
+      {
+        "name": "Nifty IT",
+        "pct": 1.35
       },
       {
         "name": "Nifty Bank",
-        "pct": -1.57
+        "pct": 0.52
+      },
+      {
+        "name": "Nifty FMCG",
+        "pct": 0.45
       },
       {
         "name": "Nifty Metal",
-        "pct": -1.61
+        "pct": 0.41
+      },
+      {
+        "name": "Nifty Energy",
+        "pct": 0.31
+      },
+      {
+        "name": "Nifty Auto",
+        "pct": -0.14
+      },
+      {
+        "name": "Nifty Realty",
+        "pct": -1.83
       }
     ],
     "sectorTrend": {
-      "leader": "Nifty IT",
+      "leader": "Nifty Pharma",
       "streak": 1,
       "prev": null,
       "status": "new / rotated"
     },
-    "biasScore": 1.39,
+    "biasScore": 0.58,
     "bias": "positive",
     "news": [
       {
-        "t": "World Stock Market Today \u2013 Nikkei 225, Kospi and Hang Seng Rise After Wall Street Rally; Sensex, Nifty Fall - Kotak Neo",
-        "tone": "pos"
+        "t": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Trade - Kotak Neo",
+        "tone": "neg"
       },
       {
-        "t": "Stock Market Highlights: Sensex Settles 370 Points Lower; Nifty Closes Above 25,560; Dr. Reddy's, Cipla Drag Most - NDTV Profit",
-        "tone": "pos"
+        "t": "Why did the stock market crash today? 5 triggers behind Sensex, Nifty\u2019s one-month low - CNBC TV18",
+        "tone": "neg"
+      },
+      {
+        "t": "Sensex closes in red, Nifty settles below 23,100 on spike in crude oil - DD News",
+        "tone": "neu"
       },
       {
         "t": "Stock market outlook today, Dec 21: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
         "tone": "neu"
       },
       {
-        "t": "News by CNBC TV18 on TradingView, 2026-12-21 \u2014 cnbctv:0880f507d094b:0 - TradingView",
-        "tone": "neu"
-      },
-      {
-        "t": "Sensex drops nearly 500 points, Nifty slips below 25,600 as crude prices rise - Free Press Kashmir",
-        "tone": "neu"
+        "t": "Indian Stock Market ends lower: Sensex falls 377 points, Nifty slips below 25,600 - Punjab Newsline",
+        "tone": "neg"
       }
     ]
   },
@@ -490,18 +490,18 @@
         "avgLoss": -8.0,
         "openTrades": [
           {
+            "name": "Varroc Engineer",
+            "ret": 22.33,
+            "days": 1
+          },
+          {
             "name": "Accent Microcell",
             "ret": 20.75,
             "days": 1
           },
           {
-            "name": "Varroc Engineer",
-            "ret": 20.46,
-            "days": 1
-          },
-          {
             "name": "Pricol Ltd",
-            "ret": 0.74,
+            "ret": 1.11,
             "days": 2
           }
         ]
