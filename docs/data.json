@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T10:37:31.994514Z",
+  "generated": "2026-12-22T17:54:28.577050Z",
   "today": "2026-07-09",
   "rows": [
     {
@@ -357,43 +357,43 @@
     }
   ],
   "market": {
-    "generated": "2026-12-22T10:37:27.166235Z",
+    "generated": "2026-12-22T17:54:24.323337Z",
     "indices": [
       {
         "name": "S&P 500",
-        "pct": 0.66
+        "pct": -0.79
       },
       {
         "name": "Dow",
-        "pct": 0.45
+        "pct": -0.28
       },
       {
         "name": "Nasdaq",
-        "pct": 0.52
+        "pct": -1.59
       },
       {
         "name": "Nikkei",
-        "pct": -0.69
+        "pct": 1.58
       },
       {
         "name": "Hang Seng",
-        "pct": 0.07
+        "pct": 0.95
       }
     ],
     "commodities": [
       {
         "name": "Brent",
-        "pct": -1.08
+        "pct": 0.62
       },
       {
         "name": "WTI",
-        "pct": 0.9
+        "pct": 2.95
       }
     ],
     "forex": [
       {
         "name": "USD/INR",
-        "pct": 0.53
+        "pct": 0.52
       }
     ],
     "vix": [
@@ -405,8 +405,8 @@
     "india": [
       {
         "name": "Sensex",
-        "d1": -0.54,
-        "w1": -1.93
+        "d1": -0.63,
+        "w1": -2.02
       },
       {
         "name": "Nifty 50",
@@ -454,8 +454,8 @@
       "prev": null,
       "status": "new / rotated"
     },
-    "biasScore": -0.06,
-    "bias": "mixed",
+    "biasScore": -0.29,
+    "bias": "negative",
     "news": [
       {
         "t": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Trade - Kotak Neo",
@@ -466,11 +466,11 @@
         "tone": "neg"
       },
       {
-        "t": "Rs 8L cr wipeout! Sensex crashes 1,100 pts, Nifty below 25,300 as Christmas cheer eludes D-St; 4 key trigg - The Economic Times",
+        "t": "Sensex falls 446 points, Nifty slips below 25,500 as crude oil prices stay above $90 - The Indian Express",
         "tone": "neg"
       },
       {
-        "t": "Why did the stock market crash today? 5 triggers behind Sensex, Nifty\u2019s slump - CNBC TV18",
+        "t": "5 reasons why the market is falling today: Sensex plunges 1,000 points - The Financial Express",
         "tone": "neg"
       },
       {
