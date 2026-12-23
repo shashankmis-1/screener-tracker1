@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T10:38:56.150407Z",
+  "generated": "2026-12-23T17:47:36.357453Z",
   "today": "2026-07-09",
   "rows": [
     {
@@ -357,43 +357,43 @@
     }
   ],
   "market": {
-    "generated": "2026-12-23T10:38:53.057970Z",
+    "generated": "2026-12-23T17:47:31.586843Z",
     "indices": [
       {
         "name": "S&P 500",
-        "pct": 0.66
+        "pct": -0.01
       },
       {
         "name": "Dow",
-        "pct": 0.45
+        "pct": 0.29
       },
       {
         "name": "Nasdaq",
-        "pct": 0.52
+        "pct": -0.44
       },
       {
         "name": "Nikkei",
-        "pct": -2.02
+        "pct": 1.58
       },
       {
         "name": "Hang Seng",
-        "pct": 1.7
+        "pct": 0.95
       }
     ],
     "commodities": [
       {
         "name": "Brent",
-        "pct": -5.89
+        "pct": -5.71
       },
       {
         "name": "WTI",
-        "pct": -3.43
+        "pct": -3.66
       }
     ],
     "forex": [
       {
         "name": "USD/INR",
-        "pct": 0.51
+        "pct": 0.5
       }
     ],
     "vix": [
@@ -454,15 +454,15 @@
       "prev": null,
       "status": "new / rotated"
     },
-    "biasScore": 0.01,
+    "biasScore": 0.22,
     "bias": "mixed",
     "news": [
       {
-        "t": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Trade - Kotak Neo",
-        "tone": "neg"
+        "t": "Closing Bell 23 December 2026: Sensex Snaps Two-Day Losing Streak, Gains 134 Points; Nifty Above 25,500 - Kotak Neo",
+        "tone": "pos"
       },
       {
-        "t": "Stock markets decline in early trade on elevated crude oil prices, foreign fund outflows - cfo.economictimes.indiatimes.com",
+        "t": "Indian Stock Market Today: Sensex Drops 308 Points - Equitypandit",
         "tone": "neg"
       },
       {
@@ -470,12 +470,12 @@
         "tone": "neu"
       },
       {
-        "t": "Indian Stock Market Today: Sensex Drops 308 Points - Equitypandit",
+        "t": "Stock markets decline in early trade on elevated crude oil prices, foreign fund outflows - cfo.economictimes.indiatimes.com",
         "tone": "neg"
       },
       {
-        "t": "Stock Market Update 23 December 2026: Sensex Fell Over 150 Points; Nifty 50 Drops Close to 25,400 in Early Trading - Kotak Neo",
-        "tone": "neg"
+        "t": "Sensex Today Ends 134 Points Higher | Nifty Above 25,550 | Bosch Up 20% - Equitymaster",
+        "tone": "pos"
       }
     ]
   },
