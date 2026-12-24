@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T17:47:36.357453Z",
+  "generated": "2026-12-24T10:47:25.513605Z",
   "today": "2026-07-09",
   "rows": [
     {
@@ -357,124 +357,124 @@
     }
   ],
   "market": {
-    "generated": "2026-12-23T17:47:31.586843Z",
+    "generated": "2026-12-24T10:47:21.291664Z",
     "indices": [
       {
         "name": "S&P 500",
-        "pct": -0.01
+        "pct": 0.82
       },
       {
         "name": "Dow",
-        "pct": 0.29
+        "pct": 0.65
       },
       {
         "name": "Nasdaq",
-        "pct": -0.44
+        "pct": 1.14
       },
       {
         "name": "Nikkei",
-        "pct": 1.58
+        "pct": 0.7
       },
       {
         "name": "Hang Seng",
-        "pct": 0.95
+        "pct": 0.46
       }
     ],
     "commodities": [
       {
         "name": "Brent",
-        "pct": -5.71
+        "pct": -2.48
       },
       {
         "name": "WTI",
-        "pct": -3.66
+        "pct": -0.17
       }
     ],
     "forex": [
       {
         "name": "USD/INR",
-        "pct": 0.5
+        "pct": 0.19
       }
     ],
     "vix": [
       {
         "name": "India VIX",
-        "pct": -4.02
+        "pct": -3.18
       }
     ],
     "india": [
       {
         "name": "Sensex",
-        "d1": -0.56,
-        "w1": -1.95
+        "d1": -0.95,
+        "w1": -1.68
       },
       {
         "name": "Nifty 50",
-        "d1": -0.14,
-        "w1": -1.45
+        "d1": -0.96,
+        "w1": -1.48
       }
     ],
     "sectors": [
       {
-        "name": "Nifty Pharma",
-        "pct": 1.35
-      },
-      {
-        "name": "Nifty Realty",
-        "pct": 0.52
-      },
-      {
-        "name": "Nifty Auto",
-        "pct": 0.5
-      },
-      {
         "name": "Nifty Bank",
-        "pct": 0.13
-      },
-      {
-        "name": "Nifty FMCG",
-        "pct": 0.07
+        "pct": -0.02
       },
       {
         "name": "Nifty Metal",
-        "pct": -0.15
+        "pct": -0.2
       },
       {
         "name": "Nifty Energy",
-        "pct": -0.28
+        "pct": -0.42
+      },
+      {
+        "name": "Nifty Pharma",
+        "pct": -0.55
+      },
+      {
+        "name": "Nifty Auto",
+        "pct": -1.63
+      },
+      {
+        "name": "Nifty Realty",
+        "pct": -1.94
+      },
+      {
+        "name": "Nifty FMCG",
+        "pct": -2.09
       },
       {
         "name": "Nifty IT",
-        "pct": -1.19
+        "pct": -2.38
       }
     ],
     "sectorTrend": {
-      "leader": "Nifty Pharma",
+      "leader": "Nifty Bank",
       "streak": 1,
       "prev": null,
       "status": "new / rotated"
     },
-    "biasScore": 0.22,
-    "bias": "mixed",
+    "biasScore": 0.66,
+    "bias": "positive",
     "news": [
       {
-        "t": "Closing Bell 23 December 2026: Sensex Snaps Two-Day Losing Streak, Gains 134 Points; Nifty Above 25,500 - Kotak Neo",
-        "tone": "pos"
-      },
-      {
-        "t": "Indian Stock Market Today: Sensex Drops 308 Points - Equitypandit",
+        "t": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Trade - Kotak Neo",
         "tone": "neg"
       },
       {
-        "t": "Stock market outlook today, Dec 23: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+        "t": "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
         "tone": "neu"
       },
       {
-        "t": "Stock markets decline in early trade on elevated crude oil prices, foreign fund outflows - cfo.economictimes.indiatimes.com",
+        "t": "5 reasons why the market is falling today: Sensex plunges 800 points, tech bleeds - The Financial Express",
         "tone": "neg"
       },
       {
-        "t": "Sensex Today Ends 134 Points Higher | Nifty Above 25,550 | Bosch Up 20% - Equitymaster",
+        "t": "Markets slide nearly 1% as IT, FMCG stocks lead sell-off; Sensex falls 780 points - ANI News",
+        "tone": "neg"
+      },
+      {
+        "t": "Sensex, Nifty open with marginal gains amid mixed global cues - DD News",
         "tone": "pos"
       }
     ]
@@ -491,17 +491,17 @@
         "openTrades": [
           {
             "name": "Varroc Engineer",
-            "ret": 21.52,
+            "ret": 22.49,
             "days": 1
           },
           {
             "name": "Accent Microcell",
-            "ret": 16.71,
+            "ret": 16.32,
             "days": 1
           },
           {
             "name": "Pricol Ltd",
-            "ret": -3.05,
+            "ret": -4.08,
             "days": 2
           }
         ]
