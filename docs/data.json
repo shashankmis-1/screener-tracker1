@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T10:56:28.079305Z",
+  "generated": "2026-12-25T17:32:52.176507Z",
   "today": "2026-07-09",
   "rows": [
     {
@@ -357,7 +357,7 @@
     }
   ],
   "market": {
-    "generated": "2026-12-25T10:56:25.035502Z",
+    "generated": "2026-12-25T17:32:48.738448Z",
     "indices": [
       {
         "name": "S&P 500",
@@ -373,7 +373,7 @@
       },
       {
         "name": "Nikkei",
-        "pct": -0.61
+        "pct": 0.7
       },
       {
         "name": "Hang Seng",
@@ -454,7 +454,7 @@
       "prev": null,
       "status": "new / rotated"
     },
-    "biasScore": 0.36,
+    "biasScore": 0.63,
     "bias": "positive",
     "news": [
       {
@@ -462,20 +462,20 @@
         "tone": "neg"
       },
       {
-        "t": "Indian stock market surges over 3 pc over Iran ceasefire, Sensex jumps 2,775 points - DD News",
+        "t": "Sensex surges 1,109 points, Nifty closes above 22,700 as IT stocks lead market recovery - DD News",
         "tone": "pos"
-      },
-      {
-        "t": "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas? - Business Standard",
-        "tone": "neu"
       },
       {
         "t": "Markets decline in early trade amid rate hike fears by US Fed - bfsi.economictimes.indiatimes.com",
         "tone": "neg"
       },
       {
-        "t": "Indices decline for a second week amid profit-booking - The Economic Times",
-        "tone": "neg"
+        "t": "Nifty and Sensex in 2026: Major Market Events That Shaped D-Street - Outlook Money",
+        "tone": "neu"
+      },
+      {
+        "t": "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas? - Business Standard",
+        "tone": "neu"
       }
     ]
   },
