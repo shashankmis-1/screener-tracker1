@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T17:36:43.996559Z",
+  "generated": "2026-12-25T10:56:28.079305Z",
   "today": "2026-07-09",
   "rows": [
     {
@@ -357,56 +357,56 @@
     }
   ],
   "market": {
-    "generated": "2026-12-24T17:36:40.680182Z",
+    "generated": "2026-12-25T10:56:25.035502Z",
     "indices": [
       {
         "name": "S&P 500",
-        "pct": 0.7
+        "pct": 0.71
       },
       {
         "name": "Dow",
-        "pct": 0.83
+        "pct": 0.86
       },
       {
         "name": "Nasdaq",
-        "pct": 0.65
+        "pct": 0.63
       },
       {
         "name": "Nikkei",
-        "pct": -1.34
+        "pct": -0.61
       },
       {
         "name": "Hang Seng",
-        "pct": 1.63
+        "pct": 0.46
       }
     ],
     "commodities": [
       {
         "name": "Brent",
-        "pct": -2.55
+        "pct": 0.17
       },
       {
         "name": "WTI",
-        "pct": -0.21
+        "pct": -0.44
       }
     ],
     "forex": [
       {
         "name": "USD/INR",
-        "pct": 0.08
+        "pct": 0.09
       }
     ],
     "vix": [
       {
         "name": "India VIX",
-        "pct": -3.18
+        "pct": -3.14
       }
     ],
     "india": [
       {
         "name": "Sensex",
-        "d1": -0.99,
-        "w1": -1.73
+        "d1": -0.95,
+        "w1": -1.68
       },
       {
         "name": "Nifty 50",
@@ -454,7 +454,7 @@
       "prev": null,
       "status": "new / rotated"
     },
-    "biasScore": 0.45,
+    "biasScore": 0.36,
     "bias": "positive",
     "news": [
       {
@@ -462,19 +462,19 @@
         "tone": "neg"
       },
       {
-        "t": "Sensex opens in red, Nifty below 23,300 points - DD News",
+        "t": "Indian stock market surges over 3 pc over Iran ceasefire, Sensex jumps 2,775 points - DD News",
+        "tone": "pos"
+      },
+      {
+        "t": "Stock market holiday: Are NSE, BSE closed on December 25 for Christmas? - Business Standard",
         "tone": "neu"
       },
       {
-        "t": "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-        "tone": "neu"
-      },
-      {
-        "t": "Sensex Today Tanks 786 Points | Nifty Below 25,300 | 2 Reasons Why Indian Share Markets Are Falling - Equitymaster",
+        "t": "Markets decline in early trade amid rate hike fears by US Fed - bfsi.economictimes.indiatimes.com",
         "tone": "neg"
       },
       {
-        "t": "5 reasons why the market is falling today: Sensex plunges 800 points, tech bleeds - The Financial Express",
+        "t": "Indices decline for a second week amid profit-booking - The Economic Times",
         "tone": "neg"
       }
     ]
@@ -496,7 +496,7 @@
           },
           {
             "name": "Accent Microcell",
-            "ret": 16.32,
+            "ret": 15.54,
             "days": 1
           },
           {
